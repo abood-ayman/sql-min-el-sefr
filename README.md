@@ -2,8 +2,9 @@
 
 كتاب مرجعي بالعربي على SQL Server (T-SQL)، مع عرض تقديمي وكتيّب تحديات.
 
-- الكتاب: sql-book-v8.pdf
+- الصفحة: https://abood-ayman.github.io/sql-min-el-sefr/
 - العرض: sql-deck-v5.pdf
 - كتيّب التحديات: sql-challenges-v3.pdf
+- الكتاب: من الصفحة، وبيتجمّع في المتصفح من الأجزاء book-1.bin لحد book-4.bin
 
-الصفحة: https://abood-ayman.github.io/sql-min-el-sefr/
+كل البيانات في الأمثلة والتحديات مصطنعة للتدريب. نسخة T-SQL المعروضة في الكتيّب ما اتشغلتش على SQL Server، فاعتبرها مسودة للمراجعة.
